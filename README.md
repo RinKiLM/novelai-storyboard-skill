@@ -31,21 +31,42 @@ Base Prompt、全局 UC、4～6 个独立的 Character 角色框、每个角色�
 
 ---
 
-## 效果预览（下面两张图可直接下载拖进 NovelAI 官网试！）
+## 效果预览（分镜卡 → 实际出图对照）
 
-> 这两张示例图本身就是脚本真实写入了 NovelAI V5 元数据的分镜卡 PNG，保存下来直接拖进 NovelAI 官网即可自动还原全部提示词与多角色坐标。
+> **使用方式**：左侧两张蓝图 PNG 本身就是脚本写入了 NovelAI V5 元数据的真实分镜卡，**下载后直接拖进 NovelAI 官网即可自动还原全部提示词与多角色坐标**。
+>
+> **效果说明**：右侧两张实测成图是在导入左侧分镜卡后，**额外添加了作者个人的画师串及其他质量/画风提示词**在 NovelAI V5 中生成的效果参考（成图已去除元数据），**并非 Skill 无修饰直接出图的效果**。本 Skill 专注解决多格分镜结构、人物站位坐标、角色拆框与日语气泡，导入后再叠上你自己常用的画师串即可快速出片。
+
+### 示例 1：4 格彩漫分镜（雨天公交站共伞）
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>4 格彩漫分镜卡示例（雨天公交站共伞）</strong><br />
+      <strong>Skill 生成的分镜卡 PNG（可直接拖入 NAI 官网）</strong><br />
       <a href="examples/comic_4panel.json">comic_4panel.json</a> · <a href="examples/comic_4panel.png">comic_4panel.png</a><br /><br />
-      <img src="examples/comic_4panel.png" alt="4 格彩漫分镜卡示例" width="320" />
+      <img src="examples/comic_4panel.png" alt="4 格彩漫分镜卡 PNG" width="320" />
     </td>
     <td align="center" width="50%">
-      <strong>双人单图构图卡示例（夕阳天台）</strong><br />
+      <strong>导入后叠加个人画师串 &amp; 质量词的参考成图</strong><br />
+      <em>仅作构图/分格/气泡落地效果参考，非 Skill 直出画风</em><br /><br />
+      <img src="examples/comic_4panel_result.jpg" alt="4 格彩漫实际生成参考图" width="320" />
+    </td>
+  </tr>
+</table>
+
+### 示例 2：双人单图构图（夕阳天台）
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Skill 生成的单图坐标卡 PNG（可直接拖入 NAI 官网）</strong><br />
       <a href="examples/single_pose.json">single_pose.json</a> · <a href="examples/single_pose.png">single_pose.png</a><br /><br />
-      <img src="examples/single_pose.png" alt="双人单图构图卡示例" width="380" />
+      <img src="examples/single_pose.png" alt="双人单图坐标卡 PNG" width="380" />
+    </td>
+    <td align="center" width="50%">
+      <strong>导入后叠加个人画师串 &amp; 质量词的参考成图</strong><br />
+      <em>仅作双人站位与互动落地效果参考，非 Skill 直出画风</em><br /><br />
+      <img src="examples/single_pose_result.jpg" alt="双人单图实际生成参考图" width="380" />
     </td>
   </tr>
 </table>
@@ -139,8 +160,10 @@ novelai-storyboard-skill/
 ├── scripts/
 │   └── make_nai_card.py        # 独立单文件校验、查看与元数据 PNG 制卡脚本（仅依赖 Pillow）
 ├── examples/
-│   ├── comic_4panel.json / .png  # 4 格彩漫示例（PNG 可直接拖入 NovelAI 验证）
-│   └── single_pose.json / .png   # 双人单图示例（PNG 可直接拖入 NovelAI 验证）
+│   ├── comic_4panel.json / .png       # 4 格彩漫示例（PNG 可直接拖入 NovelAI 验证）
+│   ├── comic_4panel_result.jpg        # 叠加个人画师串与质量词后的参考成图（已清元数据）
+│   ├── single_pose.json / .png        # 双人单图示例（PNG 可直接拖入 NovelAI 验证）
+│   └── single_pose_result.jpg         # 叠加个人画师串与质量词后的参考成图（已清元数据）
 └── tests/
     └── test_make_nai_card.py   # 离线单元测试
 ```
@@ -154,6 +177,8 @@ novelai-storyboard-skill/
 **`novelai-storyboard-skill`** is a standalone, zero-bloat Agent Skill (`SKILL.md`) for **Antigravity, Claude Code, Codex, Cursor**, and other skill-compatible AI Agents. It turns story ideas or fanart concepts into validated storyboard `.json` files plus self-verified **NovelAI Diffusion V4/V5 metadata `.png` cards**.
 
 Drag any generated `.png` (including `examples/comic_4panel.png` and `examples/single_pose.png` above) directly onto the NovelAI web interface to auto-populate Base Prompt, Undesired Content (UC), every Character Prompt box, and exact Custom `(x, y)` coordinates in one drop.
+
+> **Showcase note**: The rendered artwork images on the right (`*_result.jpg`) were generated in NovelAI V5 after importing the metadata cards on the left and adding personal artist/style and quality tags (metadata stripped from the showcase JPGs). They illustrate layout/coordinate/dialogue fidelity rather than raw unstyled skill outputs.
 
 ### Highlights
 - **Standalone & Cross-Platform**: Single-file Python CLI (`scripts/make_nai_card.py`) requiring **only `Pillow`** (PEP 723 metadata included for zero-install `uv run`).
