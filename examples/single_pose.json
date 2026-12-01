@@ -1,0 +1,30 @@
+{
+  "schema": "rk_storyboard_card_v1",
+  "title": "Sunset Rooftop Wind",
+  "mode": "single",
+  "layout": null,
+  "nai": {
+    "base_prompt": "2girls, school rooftop at golden hour sunset, chain-link fence, warm orange sky with scattered clouds, dramatic backlit rim lighting, windblown atmosphere, cowboy shot, slight low angle, shallow depth of field, cinematic anime illustration, crisp cel shading",
+    "uc": "lowres, bad anatomy, bad hands, extra digits, fused fingers, blurry, comic, manga, multiple panels, 4koma, speech bubble, text, white border, framing, monochrome, greyscale, watermark, signature",
+    "width": 1216,
+    "height": 832,
+    "steps": 28,
+    "scale": 5.5,
+    "characters": [
+      {
+        "label": "Left Girl (Leaning on fence)",
+        "prompt": "1girl, long silver hair, windblown hair, emerald eyes, white summer sailor uniform, navy collar, leaning back against chain-link fence, one hand tucking hair behind ear, head tilted right, relaxed half-lidded eyes, soft closed-mouth smile",
+        "uc": "",
+        "x": 0.34,
+        "y": 0.52
+      },
+      {
+        "label": "Right Girl (Holding cold drink)",
+        "prompt": "1girl, short chestnut bob hair, warm brown eyes, cream cardigan over white shirt, plaid skirt, turning body toward left, extending canned soda forward with right hand, raised eyebrows, playful grin",
+        "uc": "",
+        "x": 0.68,
+        "y": 0.50
+      }
+    ]
+  }
+}

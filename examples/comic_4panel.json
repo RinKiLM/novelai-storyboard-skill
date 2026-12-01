@@ -1,0 +1,108 @@
+{
+  "schema": "rk_storyboard_card_v1",
+  "title": "After-School Rainy Bus Stop",
+  "mode": "comic",
+  "layout": {
+    "schema": "rk_comic_layout_v1",
+    "template_id": "4_manga_rhythm_1_2_1",
+    "name": "4-Panel Rhythm (1 Top + 2 Middle + 1 Bottom)",
+    "canvas": {
+      "width": 832,
+      "height": 1216,
+      "reading_order": "rtl",
+      "bleed": true,
+      "margin_px": 0,
+      "gutter_px": 14
+    },
+    "panels": [
+      {
+        "index": 1,
+        "id": "panel_1",
+        "rect": {"x": 0.0, "y": 0.0, "w": 1.0, "h": 0.27},
+        "position_zh": "顶部通栏",
+        "position_en": "top wide panel",
+        "nai_anchor": "C1",
+        "role": "Rainy bus stop establishing shot"
+      },
+      {
+        "index": 2,
+        "id": "panel_2",
+        "rect": {"x": 0.5, "y": 0.27, "w": 0.5, "h": 0.34},
+        "position_zh": "中右格",
+        "position_en": "middle right panel",
+        "nai_anchor": "D3",
+        "role": "Girl offers shared umbrella"
+      },
+      {
+        "index": 3,
+        "id": "panel_3",
+        "rect": {"x": 0.0, "y": 0.27, "w": 0.5, "h": 0.34},
+        "position_zh": "中左格",
+        "position_en": "middle left panel",
+        "nai_anchor": "B3",
+        "role": "Boy surprised reaction close-up"
+      },
+      {
+        "index": 4,
+        "id": "panel_4",
+        "rect": {"x": 0.0, "y": 0.61, "w": 1.0, "h": 0.39},
+        "position_zh": "底部大格",
+        "position_en": "bottom wide panel",
+        "nai_anchor": "C4",
+        "role": "Walking home under one umbrella"
+      }
+    ]
+  },
+  "nai": {
+    "base_prompt": "full color, color manga page, cel shading, full-bleed comic page, edge-to-edge panels, no outer white margin, thin white gutters between panels only, right-to-left reading order, vertical Japanese text, 4 panels in 1-2-1 layout: top wide panel rainy suburban bus stop at dusk with 2 students; middle right panel upper-body shot of girl holding clear umbrella; middle left panel close-up reaction of boy; bottom wide panel 2 students walking side by side along wet street under warm streetlights, cinematic rain reflections",
+    "uc": "lowres, bad anatomy, bad hands, extra digits, fused fingers, blurry, white border, thick border, outer margin, page margin, framing, letterboxed, wide gutters, monochrome, greyscale, gradient shading, soft glow, gibberish text, blurred text, furigana, ruby text, ふりがな, ルビ, overlapping speech bubbles, watermark, signature",
+    "width": 832,
+    "height": 1216,
+    "steps": 28,
+    "scale": 5.5,
+    "characters": [
+      {
+        "label": "Panel 1 right (Girl)",
+        "prompt": "Panel 1 right, 1girl, shoulder-length dark blue hair, amber eyes, navy blazer school uniform, plaid skirt, standing under bus stop shelter, glancing sideways toward left, holding folded clear umbrella",
+        "uc": "",
+        "x": 0.72,
+        "y": 0.14
+      },
+      {
+        "label": "Panel 1 left (Boy)",
+        "prompt": "Panel 1 left, 1boy, messy black hair, dark blazer school uniform, damp shoulders, looking up at heavy rain with slightly dropped shoulders, hands in pockets",
+        "uc": "",
+        "x": 0.28,
+        "y": 0.14
+      },
+      {
+        "label": "Panel 2 (Girl offering umbrella)",
+        "prompt": "Panel 2 middle right, 1girl, shoulder-length dark blue hair, amber eyes, navy blazer, holding open clear vinyl umbrella slightly tilted left, bright curved eyes, light blush on cheeks, small open smile, White speech bubble: \"一緒に入る？\"",
+        "uc": "",
+        "x": 0.75,
+        "y": 0.44
+      },
+      {
+        "label": "Panel 3 (Boy reaction)",
+        "prompt": "Panel 3 middle left, close-up, 1boy, messy black hair, brown eyes, dark blazer collar, widened eyes, slightly parted lips, looking right, faint blush near ears, White speech bubble: \"えっ、いいの？\"",
+        "uc": "",
+        "x": 0.25,
+        "y": 0.44
+      },
+      {
+        "label": "Panel 4 right (Girl walking)",
+        "prompt": "Panel 4 bottom right, 1girl, shoulder-length dark blue hair, navy blazer, plaid skirt, walking left side by side under shared clear umbrella, smiling warmly while looking slightly ahead, no text",
+        "uc": "",
+        "x": 0.62,
+        "y": 0.80
+      },
+      {
+        "label": "Panel 4 left (Boy walking)",
+        "prompt": "Panel 4 bottom left, 1boy, messy black hair, dark blazer school uniform, holding shared clear umbrella handle high and tilted right to shield her shoulder, looking down with shy slight smile, no text",
+        "uc": "",
+        "x": 0.38,
+        "y": 0.80
+      }
+    ]
+  }
+}
